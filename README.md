@@ -5,6 +5,6 @@ Earn coins by mining right in your browser: no install, no account.
 
 Early stage and experimental. The network is young.
 
-Website: https://ameixacoin.duckdns.org
+Website: https://ameixacoin.top/
 
 Free to mine. Coins are earned, not sold.
